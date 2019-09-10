@@ -12,4 +12,4 @@ With an internet choice for iPhone Repair, you are able to really ship the devic
 
 So in case your iPhone has shot a spill and you're worried, worry not, this's an extremely common occurrence and you've choices that are numerous for fixing the cell phone of yours.
 
-Find More Information: 
+Find More Information: https://certifiedphonerepairsg.com/iphone-repair-singapore/
